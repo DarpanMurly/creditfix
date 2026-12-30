@@ -22,7 +22,7 @@ declare global {
 }
 
 const VAULT_KEY = 'creditfix_vault_v1';
-const FINRIGHTS_SUITE: { name: string; tag: string; url: string; current?: boolean }[] = [{"name":"FlightClaim","tag":"EU261 / US DOT / DGCA Cash","url":"https://flightclaim.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"CreditFix","tag":"RBI ₹100/Day & FCRA § 611","url":"#check","current":true},{"name":"DepositBack","tag":"Deposit 2x–3x Treble Damages","url":"https://depositback.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"BillCut","tag":"Hospital Bill 0% Cut","url":"https://billcut.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"FraudShield","tag":"UPI/Card Zero-Liability","url":"https://fraudshield.onrender.com/?utm_source=crosslink_creditfix","current":false}];
+const FINRIGHTS_SUITE: { name: string; tag: string; url: string; current?: boolean }[] = [{"name":"FlightClaim","tag":"EU261 / US DOT / DGCA Cash","url":"https://flightclaim-co74.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"CreditFix","tag":"RBI ₹100/Day & FCRA § 611","url":"#check","current":true},{"name":"DepositBack","tag":"Deposit 2x–3x Treble Damages","url":"https://depositback-ghyk.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"BillCut","tag":"Hospital Bill 0% Cut","url":"https://billcut.onrender.com/?utm_source=crosslink_creditfix","current":false},{"name":"FraudShield","tag":"UPI/Card Zero-Liability","url":"https://fraudshield-zl2n.onrender.com/?utm_source=crosslink_creditfix","current":false}];
 const STATUS_LIST: string[] = ["DRAFT","SENT_BUREAU","ESCALATED_OMBUDSMAN","RECTIFIED_PAID"];
 
 function loadRazorpayScript(): Promise<boolean> {

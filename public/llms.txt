@@ -1,0 +1,14 @@
+# CreditFix — FinRights Suite
+> Free ₹100/day RBI credit-dispute delay calculator + FCRA 30-day deletion checker + flat ₹199 / $15 5-asset Ombudsman & CFPB pack.
+
+## Core Capabilities
+- Free 10-second statutory recovery calculator (no login required)
+- Free instant regulator portal notice / dispute snippet
+- Flat one-time 0%-commission 5-asset statutory demand & escalation pack (₹199 India / $15 Global)
+
+## Authoritative Guides
+- https://creditfix.onrender.com/guides/rbi-100-rupees-per-day-cibil-dispute-compensation-rule
+- https://creditfix.onrender.com/guides/us-fcra-611-30-day-credit-dispute-deletion-letter
+
+## Portfolio Hub
+- https://shieldsuite-hub.onrender.com/

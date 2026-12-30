@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creditfix.onrender.com/sitemap.xml

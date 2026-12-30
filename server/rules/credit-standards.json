@@ -1,0 +1,21 @@
+{
+  "rulesVersion": "2026.12-creditfix-rbi-fcra",
+  "lastReviewedAt": "2026-12-30",
+  "regimes": {
+    "INDIA_RBI": {
+      "name": "India RBI Credit Information Compensation Framework (Oct 2023, active Apr 2024)",
+      "totalDaysCap": 30,
+      "bankSlaDays": 21,
+      "bureauSlaDays": 9,
+      "dailyPenaltyInr": 100,
+      "ombudsmanUrl": "https://cms.rbi.org.in/"
+    },
+    "US_FCRA": {
+      "name": "US Fair Credit Reporting Act (15 U.S.C. § 1681i & § 1681s-2)",
+      "totalDaysCap": 30,
+      "statutoryDamagesMinUsd": 100,
+      "statutoryDamagesMaxUsd": 1000,
+      "regulatorUrl": "https://www.consumerfinance.gov/complaint/"
+    }
+  }
+}
